@@ -6,3 +6,4 @@ def subtract(a, b):
 
 if __name__ == "__main__":
     print("Calculator initialized.")
+def multiply(a, b): return a * b
